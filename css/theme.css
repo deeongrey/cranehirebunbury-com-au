@@ -1,0 +1,13 @@
+:root {
+  --ink: #1a1f24;
+  --muted: #4b5560;
+  --paper: #f3f4f2;
+  --card: #ffffff;
+  --line: #d9ddd8;
+  --brand: #24343c;
+  --brand-dark: #152027;
+  --brand-soft: #e6ece8;
+  --accent: #c56a12;
+  --font: "Barlow", "Segoe UI", sans-serif;
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+}
