@@ -3,6 +3,6 @@
   "baseUrl": "https://cranehirebunbury.com.au",
   "email": "admin@cranehirebunbury.com.au",
   "phone": "",
-  "formEndpoint": "https://formsubmit.co",
+  "formEndpoint": "https://api.web3forms.com/submit",
   "testimonials": []
 }
